@@ -1,0 +1,3 @@
+vpc_id      = "vpc-xxxxxxxxxxxxxxxxx"
+subnet_id   = "subnet-xxxxxxxxxxxxxxxxx"
+domain_name = "your-domain.example"

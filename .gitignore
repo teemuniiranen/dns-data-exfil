@@ -1,0 +1,17 @@
+# Blog and notes
+blog-post/
+draft/
+
+# Log data from demo runs
+log-samples/
+
+# Architecture source
+*.excalidraw
+
+# Claude Code
+.claude/
+
+# Terraform state and providers
+**/.terraform/
+*.tfstate
+*.tfstate.backup
